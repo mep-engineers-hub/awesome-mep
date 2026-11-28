@@ -50,6 +50,7 @@ Each section uses the same table. Full details of each entry (worked example, li
 | [azogue/psychrochart](https://github.com/azogue/psychrochart) | Draws psychrometric charts with overlays of points, lines and zones. | MIT | Python library | Found | — | — |
 | [pythermalcomfort/pythermalcomfort](https://github.com/pythermalcomfort/pythermalcomfort) | Thermal comfort indices, including PMV/PPD and adaptive models. | MIT | Python library | Found | — | — |
 | [LBNL-ETA/EnergyPlus-MCP](https://github.com/LBNL-ETA/EnergyPlus-MCP) | MCP server that lets an AI agent set up and run EnergyPlus models; exploratory. | ❔ BSD-style (LBNL License.txt) | MCP server (Python) | Found | — | — |
+| [HVAC Sizing Tools](https://hvac-calculators.vercel.app/) | Free US homeowner screening calculators for heat pump and mini-split size, ACH, duct diameter, CFM, water-heater first-hour rating, and a replacement-cost planning range; not Manual J. Author: me. | 🔒 source not published | Web | Found | — | [hvac-sizing-tools](entries/hvac-sizing-tools.md) |
 
 ## Duct and pipe sizing
 
