@@ -18,7 +18,7 @@ This is not a broad AEC directory. For that, see [Awesome AECO](https://github.c
 
 License flags: ⚠ copyleft: GPL, AGPL, LGPL or MPL (the cell names which; check before commercial use) · 🔒 custom, source-available or non-OSI license (read the terms before any reuse) · ⛔ no license (do not reuse code) · ❔ NOASSERTION or non-standard license text (open the LICENSE file before reuse).
 
-Seed entries (15.11.2026 and 16.11.2026) are tier Found: listed from public information, licenses read from each repo on those dates. Nobody here has run them yet. Platform is the host app or the repo's main language as GitHub reports it.
+Rows at tier Found are listed from public information; licenses were read from each repo on the date the row was added (15.11.2026, 16.11.2026 or 22.12.2026). Rows at Tried link an entry file with the test record. Platform is the host app or the repo's main language as GitHub reports it.
 
 ## Contents
 
@@ -143,6 +143,23 @@ Tools that cover several MEP disciplines in one package.
 | [DynMEP/YOLOplan](https://github.com/DynMEP/YOLOplan) | Detects and counts symbols on drawings with a YOLO model. | ⚠ AGPL-3.0 | Python | Found | — | — |
 | [permitzip/mutinybim](https://github.com/permitzip/mutinybim) | Browser-based BIM engine with trade add-ons. | Apache-2.0 | Web (TypeScript) | Found | — | — |
 | [OpenAEC-Foundation/ifccad](https://github.com/OpenAEC-Foundation/ifccad) | Drawing profile for IFC5/IFCX; alpha. | ⚠ MPL-2.0 | Rust | Found | — | — |
+| [Nice3point/RevitToolkit](https://github.com/Nice3point/RevitToolkit) | Helper library for Revit add-in development. | MIT | .NET library (C#) | Found | — | — |
+| [chuongmep/RevitAddInManager](https://github.com/chuongmep/RevitAddInManager) | Reloads add-in DLLs without restarting Revit, for add-in developers. | MIT | Revit add-in (C#) | Found | — | — |
+| [ricaun-io/ricaun.RevitTest](https://github.com/ricaun-io/ricaun.RevitTest) | NUnit test framework that runs Revit API tests across Revit versions. | MIT | .NET library (C#) | Found | — | — |
+| [jeremytammik/the_building_coder_samples](https://github.com/jeremytammik/the_building_coder_samples) | Revit API sample code from The Building Coder blog. | MIT | Revit add-in samples (C#) | Found | — | — |
+| [ADN-DevTech/RevitTrainingMaterial](https://github.com/ADN-DevTech/RevitTrainingMaterial) | Revit API training labs from Autodesk developer support; inactive since 2021. | MIT | Revit add-in samples (C#) | Found | — | — |
+| [DynamoDS/Dynamo](https://github.com/DynamoDS/Dynamo) | Visual programming engine behind Dynamo for Revit. | Apache-2.0 | Desktop (C#) | Found | — | — |
+| [DynamoDS/DynamoRevit](https://github.com/DynamoDS/DynamoRevit) | Dynamo libraries that connect Dynamo to Revit. | Apache-2.0 | Revit (Dynamo, C#) | Found | — | — |
+| [andydandy74/ClockworkForDynamo](https://github.com/andydandy74/ClockworkForDynamo) | Package of 450+ custom Dynamo nodes. | MIT | Revit (Dynamo, Python) | Found | — | — |
+| [johnpierson/RhythmForDynamo](https://github.com/johnpierson/RhythmForDynamo) | Dynamo nodes for Revit. | BSD-3-Clause | Revit (Dynamo, C#) | Found | — | — |
+| [Amoursol/dynamoPython](https://github.com/Amoursol/dynamoPython) | Python examples for Dynamo; inactive since 2024. | MIT | Revit (Dynamo, Python) | Found | — | — |
+| [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | IFC library and geometry engine; the repo also holds Bonsai, the Blender BIM add-on. | ⚠ LGPL-3.0 | Library (C++, Python) | Found | — | — |
+| [ThatOpen/engine_web-ifc](https://github.com/ThatOpen/engine_web-ifc) | Reads and writes IFC files in JavaScript. | ⚠ MPL-2.0 | Web library (TypeScript) | Found | — | — |
+| [ThatOpen/engine_components](https://github.com/ThatOpen/engine_components) | Web BIM viewer components built on web-ifc. | MIT | Web library (TypeScript) | Found | — | — |
+| [xBimTeam/XbimEssentials](https://github.com/xBimTeam/XbimEssentials) | Core .NET library for reading and writing IFC data. | ❔ CDDL (LICENCE.md) | .NET library (C#) | Found | — | — |
+| [specklesystems/speckle-server](https://github.com/specklesystems/speckle-server) | Self-hostable model exchange server with a web 3D viewer. | ❔ Apache-2.0, except two Enterprise-licensed modules (LICENSE) | Web server (TypeScript) | Found | — | — |
+| [specklesystems/speckle-sharp-connectors](https://github.com/specklesystems/speckle-sharp-connectors) | Speckle connectors for desktop apps, including Revit. | Apache-2.0 | Revit and other hosts (C#) | Found | — | — |
+| [specklesystems/specklepy](https://github.com/specklesystems/specklepy) | Python SDK for Speckle. | Apache-2.0 | Python library | Found | — | — |
 
 ## Python libraries
 
