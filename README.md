@@ -18,7 +18,7 @@ This is not a broad AEC directory. For that, see [Awesome AECO](https://github.c
 
 License flags: ⚠ copyleft: GPL, AGPL, LGPL or MPL (the cell names which; check before commercial use) · 🔒 custom, source-available or non-OSI license (read the terms before any reuse) · ⛔ no license (do not reuse code) · ❔ NOASSERTION or non-standard license text (open the LICENSE file before reuse).
 
-Seed entries (15.11.2026 and 16.11.2026) are tier Found: listed from public information, licenses read from each repo on those dates. Nobody here has run them yet. Platform is the host app or the repo's main language as GitHub reports it.
+Rows at tier Found are listed from public information; licenses were read from each repo on the date the row was added (15.11.2026 or 16.11.2026). Rows at Tried link an entry file with the test record. Platform is the host app or the repo's main language as GitHub reports it.
 
 ## Contents
 

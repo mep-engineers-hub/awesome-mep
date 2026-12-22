@@ -11,7 +11,7 @@ The organization-wide rules in the [.github CONTRIBUTING](https://github.com/mep
 3. Add one row to the right section of [README.md](README.md), alphabetical order.
 4. Set the tier honestly (see [TIERS.md](TIERS.md)). Without test evidence, it is **Found**.
 5. Flag the license: ⚠ for copyleft (GPL, AGPL, LGPL, MPL), 🔒 for custom or source-available, ⛔ for no license.
-6. Open a pull request. One member reviews; the maintainer merges.
+6. Open a pull request. The maintainer reviews and merges it.
 
 ## Promote a tier
 
