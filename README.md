@@ -42,26 +42,26 @@ Each section uses the same table. Full details of each entry (worked example, li
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
-| [psychrometrics/psychrolib](https://github.com/psychrometrics/psychrolib) | Psychrometric property functions (ASHRAE psychrometric equations; edition per repo docs). | MIT | Library (multi-language) | Tried | HusseinRagab / 15.11.2026 | [psychrolib](entries/psychrolib.md) |
-| [CoolProp/CoolProp](https://github.com/CoolProp/CoolProp) | Fluid, refrigerant and humid-air property library. | MIT | Library (C++, wrappers) | Found | — | — |
-| [portyanikhin/pyfluids](https://github.com/portyanikhin/pyfluids) | Python wrapper over CoolProp. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [pyfluids](entries/pyfluids.md) |
-| [TomLXXVI/python-hvac](https://github.com/TomLXXVI/python-hvac) | HVAC loads (RTS method) plus air, hydronic and refrigeration helpers. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [python-hvac](entries/python-hvac.md) |
-| [simeononsecurity/Manual-J-Load-Calculator](https://github.com/simeononsecurity/Manual-J-Load-Calculator) | Residential load calculator (Manual J method). | MIT | Web (JavaScript) | Found | — | — |
 | [azogue/psychrochart](https://github.com/azogue/psychrochart) | Draws psychrometric charts with overlays of points, lines and zones. | MIT | Python library | Found | — | — |
-| [pythermalcomfort/pythermalcomfort](https://github.com/pythermalcomfort/pythermalcomfort) | Thermal comfort indices, including PMV/PPD and adaptive models. | MIT | Python library | Found | — | — |
+| [CoolProp/CoolProp](https://github.com/CoolProp/CoolProp) | Fluid, refrigerant and humid-air property library. | MIT | Library (C++, wrappers) | Found | — | — |
 | [LBNL-ETA/EnergyPlus-MCP](https://github.com/LBNL-ETA/EnergyPlus-MCP) | MCP server that lets an AI agent set up and run EnergyPlus models; exploratory. | ❔ BSD-style (LBNL License.txt) | MCP server (Python) | Found | — | — |
+| [portyanikhin/pyfluids](https://github.com/portyanikhin/pyfluids) | Python wrapper over CoolProp. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [pyfluids](entries/pyfluids.md) |
+| [psychrometrics/psychrolib](https://github.com/psychrometrics/psychrolib) | Psychrometric property functions (ASHRAE psychrometric equations; edition per repo docs). | MIT | Library (multi-language) | Tried | HusseinRagab / 15.11.2026 | [psychrolib](entries/psychrolib.md) |
+| [pythermalcomfort/pythermalcomfort](https://github.com/pythermalcomfort/pythermalcomfort) | Thermal comfort indices, including PMV/PPD and adaptive models. | MIT | Python library | Found | — | — |
+| [simeononsecurity/Manual-J-Load-Calculator](https://github.com/simeononsecurity/Manual-J-Load-Calculator) | Residential load calculator (Manual J method). | MIT | Web (JavaScript) | Found | — | — |
+| [TomLXXVI/python-hvac](https://github.com/TomLXXVI/python-hvac) | HVAC loads (RTS method) plus air, hydronic and refrigeration helpers. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [python-hvac](entries/python-hvac.md) |
 
 ## Duct and pipe sizing
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
-| [CalebBell/fluids](https://github.com/CalebBell/fluids) | Pipe friction, fittings, pumps and pipe schedules. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [fluids](entries/fluids.md) |
-| [USEPA/WNTR](https://github.com/USEPA/WNTR) | EPANET-compatible water network solver. | ❔ NOASSERTION | Python library | Found | — | — |
 | [akseidel/WpfaksDuctOMatic](https://github.com/akseidel/WpfaksDuctOMatic) | Duct calculator; inactive since 2021. | MIT | Windows (WPF, C#) | Found | — | — |
 | [ashpursglove/Ashs_MEP_Playground](https://github.com/ashpursglove/Ashs_MEP_Playground) | Piping hydraulics diagrams and electrical single-line drawings. | ⛔ none | Web (TypeScript) | Found | — | — |
+| [CalebBell/fluids](https://github.com/CalebBell/fluids) | Pipe friction, fittings, pumps and pipe schedules. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [fluids](entries/fluids.md) |
 | [e2nIEE/pandapipes](https://github.com/e2nIEE/pandapipes) | Steady-state solver for looped pipe networks (water, gas, heat). | BSD-3-Clause | Python library | Found | — | — |
-| [wangzhichao-jpg/OpenHydroNet](https://github.com/wangzhichao-jpg/OpenHydroNet) | Hydronic balancing with index-circuit and scenario runs; ships validation and known-limits notes. New repo. | Apache-2.0 | Python/Electron | Found | — | — |
 | [jlillywh/RTHYM-MOC](https://github.com/jlillywh/RTHYM-MOC) | Water-hammer transient analysis by the method of characteristics. Small, new repo. | MIT | Python | Found | — | — |
+| [USEPA/WNTR](https://github.com/USEPA/WNTR) | EPANET-compatible water network solver. | ❔ NOASSERTION | Python library | Found | — | — |
+| [wangzhichao-jpg/OpenHydroNet](https://github.com/wangzhichao-jpg/OpenHydroNet) | Hydronic balancing with index-circuit and scenario runs; ships validation and known-limits notes. New repo. | Apache-2.0 | Python/Electron | Found | — | — |
 
 ## Pumps and fans
 
@@ -80,10 +80,10 @@ Each section uses the same table. Full details of each entry (worked example, li
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
 | [DonVito1982/SprayHydraulic](https://github.com/DonVito1982/SprayHydraulic) | Hazen-Williams sprinkler network solver. | ⛔ none | Python | Found | — | — |
-| [yeoyong2002-coder/K-Fire-Hydraulic-Solver](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver) | Sprinkler hydraulics solver (Korean). | ⛔ none | Not stated | Found | — | — |
 | [eliteweblabs/fire-pump-curve-app](https://github.com/eliteweblabs/fire-pump-curve-app) | Fire-pump curve from three rated points. | ⛔ none | Web (JavaScript) | Found | — | — |
-| [jmdreher1-svg/Fire-Pump-Test-Curves](https://github.com/jmdreher1-svg/Fire-Pump-Test-Curves) | Fire-pump test curve plotter (Chart.js). | ⛔ none | Web (HTML) | Found | — | — |
 | [FireDynamics/fdsreader](https://github.com/FireDynamics/fdsreader) | Reads FDS fire-simulation output for post-processing. | ⚠ GPL-3.0 | Python library | Found | — | — |
+| [jmdreher1-svg/Fire-Pump-Test-Curves](https://github.com/jmdreher1-svg/Fire-Pump-Test-Curves) | Fire-pump test curve plotter (Chart.js). | ⛔ none | Web (HTML) | Found | — | — |
+| [yeoyong2002-coder/K-Fire-Hydraulic-Solver](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver) | Sprinkler hydraulics solver (Korean). | ⛔ none | Not stated | Found | — | — |
 
 ## Electrical (links only)
 
@@ -91,8 +91,8 @@ Listed for completeness; not tested by this group.
 
 | Tool | What it does | License | Platform | Link |
 | --- | --- | --- | --- | --- |
-| [haydenburrows30/qmlElectrical](https://github.com/haydenburrows30/qmlElectrical) | Cable sizing and voltage-drop calculator. | MIT | Desktop (Python, QML) | [GitHub](https://github.com/haydenburrows30/qmlElectrical) |
 | [e2nIEE/pandapower](https://github.com/e2nIEE/pandapower) | Power-system load flow and short-circuit analysis. | BSD-3-Clause | Python library | [GitHub](https://github.com/e2nIEE/pandapower) |
+| [haydenburrows30/qmlElectrical](https://github.com/haydenburrows30/qmlElectrical) | Cable sizing and voltage-drop calculator. | MIT | Desktop (Python, QML) | [GitHub](https://github.com/haydenburrows30/qmlElectrical) |
 
 ## Multi-discipline suites
 
@@ -114,60 +114,60 @@ Tools that cover several MEP disciplines in one package.
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
-| [mozman/ezdxf](https://github.com/mozman/ezdxf) | Read and write DXF files. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [ezdxf](entries/ezdxf.md) |
-| [stevenkfirth/xgbxml](https://github.com/stevenkfirth/xgbxml) | Create and edit gbXML. | MIT | Python library | Found | — | — |
-| [storytold/cadcraft](https://github.com/storytold/cadcraft) | Clean-room 2D/3D CAD for DXF and DWG, with CLI and MCP access. | Apache-2.0 | Desktop/CLI (Rust) | Found | — | — |
-| [lookup-foundation/RevitLookup](https://github.com/lookup-foundation/RevitLookup) | Revit API explorer for elements and parameters. | MIT | Revit add-in (C#) | Found | — | — |
-| [Nice3point/RevitTemplates](https://github.com/Nice3point/RevitTemplates) | Templates for new Revit add-in projects. | MIT | Revit add-in templates (C#) | Found | — | — |
-| [bimone/addins-excelexporterimporter](https://github.com/bimone/addins-excelexporterimporter) | Revit schedule export to and import from Excel. | MIT | Revit add-in (C#) | Found | — | — |
-| [kristiangl/RevitSheetExporter](https://github.com/kristiangl/RevitSheetExporter) | Bulk export of Revit sheets to PDF, DWG and IFC. | MIT | Revit add-in (C#) | Found | — | — |
-| [M2Dawn/BIM-Automation-Tool](https://github.com/M2Dawn/BIM-Automation-Tool) | Batch export of DWG, PDF, IFC, NWC and schedules. | MIT | Revit add-in (C#) | Found | — | — |
-| [Cazorlas/PaperPlus](https://github.com/Cazorlas/PaperPlus) | Revit add-in with batch PDF and DWG export among other tools. | BSL-1.0 | Revit add-in | Found | — | — |
-| [pyrevitlabs/pyRevit](https://github.com/pyrevitlabs/pyRevit) | Python platform for building Revit tools. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
-| [ErikFrits/EF-Tools](https://github.com/ErikFrits/EF-Tools) | pyRevit tools for sheets, renumbering, renaming and selection. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
-| [Seed-43/Seed43](https://github.com/Seed-43/Seed43) | pyRevit productivity suite. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
-| [datadrivenconstruction/ImportExcelToRevit](https://github.com/datadrivenconstruction/ImportExcelToRevit) | Imports parameter values into Revit from Excel. | ⚠ GPL-3.0 | Revit (Dynamo/script) | Found | — | — |
-| [gtalarico/pyrevitplus](https://github.com/gtalarico/pyrevitplus) | pyRevit+ helpers, including open-in-Excel; stale. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
-| [tillbaum/pytiba](https://github.com/tillbaum/pytiba) | pyRevit PDF export tool. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
-| [permpong13/P13](https://github.com/permpong13/P13) | pyRevit helpers for Excel schedules, sheets, parameters and MEP. | ⛔ none | Revit (pyRevit) | Found | — | — |
-| [DomCR/ACadSharp](https://github.com/DomCR/ACadSharp) | Reads and writes DWG (AC1014 to AC1032) and DXF. | MIT | .NET library (C#) | Found | — | — |
-| [monozukuri-ai/ezdwg](https://github.com/monozukuri-ai/ezdwg) | Reads DWG files from Python. Small, new repo. | MIT | Python library (Rust core) | Found | — | — |
-| [aegis1980/cad-to-shapely](https://github.com/aegis1980/cad-to-shapely) | Turns DXF geometry into shapely polygons, for example room outlines. | MIT | Python library | Found | — | — |
-| [mlightcad/cad-viewer](https://github.com/mlightcad/cad-viewer) | Views DWG and DXF drawings in a web browser. | MIT | Web (TypeScript) | Found | — | — |
-| [CEXT-Dan/PyRx](https://github.com/CEXT-Dan/PyRx) | Runs Python inside AutoCAD and compatible CAD hosts. | ⚠ LGPL-3.0 | AutoCAD plug-in (C++) | Found | — | — |
-| [BIM2SIM/bim2sim](https://github.com/BIM2SIM/bim2sim) | Converts IFC models into thermal zones and building-simulation inputs. | ⚠ LGPL-3.0 | Python library | Found | — | — |
-| [chuongmep/OpenMEP](https://github.com/chuongmep/OpenMEP) | Dynamo nodes for MEP elements in Revit. | MIT | Revit (Dynamo, C#) | Found | — | — |
-| [bvn-architecture/RevitBatchProcessor](https://github.com/bvn-architecture/RevitBatchProcessor) | Runs scripted tasks on many Revit files in batch. | ⚠ GPL-3.0 | Revit (Python) | Found | — | — |
-| [CyrilWaechter/pyRevitMEP](https://github.com/CyrilWaechter/pyRevitMEP) | pyRevit tools aimed at MEP modelling. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
-| [PerkinsAndWill-IO/sPrint](https://github.com/PerkinsAndWill-IO/sPrint) | Browser extension for batch printing sheets from Autodesk Construction Cloud. | MIT | Chrome extension (TypeScript) | Found | — | — |
-| [DynMEP/YOLOplan](https://github.com/DynMEP/YOLOplan) | Detects and counts symbols on drawings with a YOLO model. | ⚠ AGPL-3.0 | Python | Found | — | — |
-| [permitzip/mutinybim](https://github.com/permitzip/mutinybim) | Browser-based BIM engine with trade add-ons. | Apache-2.0 | Web (TypeScript) | Found | — | — |
-| [OpenAEC-Foundation/ifccad](https://github.com/OpenAEC-Foundation/ifccad) | Drawing profile for IFC5/IFCX; alpha. | ⚠ MPL-2.0 | Rust | Found | — | — |
-| [Nice3point/RevitToolkit](https://github.com/Nice3point/RevitToolkit) | Helper library for Revit add-in development. | MIT | .NET library (C#) | Found | — | — |
-| [chuongmep/RevitAddInManager](https://github.com/chuongmep/RevitAddInManager) | Reloads add-in DLLs without restarting Revit, for add-in developers. | MIT | Revit add-in (C#) | Found | — | — |
-| [ricaun-io/ricaun.RevitTest](https://github.com/ricaun-io/ricaun.RevitTest) | NUnit test framework that runs Revit API tests across Revit versions. | MIT | .NET library (C#) | Found | — | — |
-| [jeremytammik/the_building_coder_samples](https://github.com/jeremytammik/the_building_coder_samples) | Revit API sample code from The Building Coder blog. | MIT | Revit add-in samples (C#) | Found | — | — |
 | [ADN-DevTech/RevitTrainingMaterial](https://github.com/ADN-DevTech/RevitTrainingMaterial) | Revit API training labs from Autodesk developer support; inactive since 2021. | MIT | Revit add-in samples (C#) | Found | — | — |
+| [aegis1980/cad-to-shapely](https://github.com/aegis1980/cad-to-shapely) | Turns DXF geometry into shapely polygons, for example room outlines. | MIT | Python library | Found | — | — |
+| [Amoursol/dynamoPython](https://github.com/Amoursol/dynamoPython) | Python examples for Dynamo; inactive since 2024. | MIT | Revit (Dynamo, Python) | Found | — | — |
+| [andydandy74/ClockworkForDynamo](https://github.com/andydandy74/ClockworkForDynamo) | Package of 450+ custom Dynamo nodes. | MIT | Revit (Dynamo, Python) | Found | — | — |
+| [BIM2SIM/bim2sim](https://github.com/BIM2SIM/bim2sim) | Converts IFC models into thermal zones and building-simulation inputs. | ⚠ LGPL-3.0 | Python library | Found | — | — |
+| [bimone/addins-excelexporterimporter](https://github.com/bimone/addins-excelexporterimporter) | Revit schedule export to and import from Excel. | MIT | Revit add-in (C#) | Found | — | — |
+| [bvn-architecture/RevitBatchProcessor](https://github.com/bvn-architecture/RevitBatchProcessor) | Runs scripted tasks on many Revit files in batch. | ⚠ GPL-3.0 | Revit (Python) | Found | — | — |
+| [Cazorlas/PaperPlus](https://github.com/Cazorlas/PaperPlus) | Revit add-in with batch PDF and DWG export among other tools. | BSL-1.0 | Revit add-in | Found | — | — |
+| [CEXT-Dan/PyRx](https://github.com/CEXT-Dan/PyRx) | Runs Python inside AutoCAD and compatible CAD hosts. | ⚠ LGPL-3.0 | AutoCAD plug-in (C++) | Found | — | — |
+| [chuongmep/OpenMEP](https://github.com/chuongmep/OpenMEP) | Dynamo nodes for MEP elements in Revit. | MIT | Revit (Dynamo, C#) | Found | — | — |
+| [chuongmep/RevitAddInManager](https://github.com/chuongmep/RevitAddInManager) | Reloads add-in DLLs without restarting Revit, for add-in developers. | MIT | Revit add-in (C#) | Found | — | — |
+| [CyrilWaechter/pyRevitMEP](https://github.com/CyrilWaechter/pyRevitMEP) | pyRevit tools aimed at MEP modelling. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
+| [datadrivenconstruction/ImportExcelToRevit](https://github.com/datadrivenconstruction/ImportExcelToRevit) | Imports parameter values into Revit from Excel. | ⚠ GPL-3.0 | Revit (Dynamo/script) | Found | — | — |
+| [DomCR/ACadSharp](https://github.com/DomCR/ACadSharp) | Reads and writes DWG (AC1014 to AC1032) and DXF. | MIT | .NET library (C#) | Found | — | — |
 | [DynamoDS/Dynamo](https://github.com/DynamoDS/Dynamo) | Visual programming engine behind Dynamo for Revit. | Apache-2.0 | Desktop (C#) | Found | — | — |
 | [DynamoDS/DynamoRevit](https://github.com/DynamoDS/DynamoRevit) | Dynamo libraries that connect Dynamo to Revit. | Apache-2.0 | Revit (Dynamo, C#) | Found | — | — |
-| [andydandy74/ClockworkForDynamo](https://github.com/andydandy74/ClockworkForDynamo) | Package of 450+ custom Dynamo nodes. | MIT | Revit (Dynamo, Python) | Found | — | — |
-| [johnpierson/RhythmForDynamo](https://github.com/johnpierson/RhythmForDynamo) | Dynamo nodes for Revit. | BSD-3-Clause | Revit (Dynamo, C#) | Found | — | — |
-| [Amoursol/dynamoPython](https://github.com/Amoursol/dynamoPython) | Python examples for Dynamo; inactive since 2024. | MIT | Revit (Dynamo, Python) | Found | — | — |
+| [DynMEP/YOLOplan](https://github.com/DynMEP/YOLOplan) | Detects and counts symbols on drawings with a YOLO model. | ⚠ AGPL-3.0 | Python | Found | — | — |
+| [ErikFrits/EF-Tools](https://github.com/ErikFrits/EF-Tools) | pyRevit tools for sheets, renumbering, renaming and selection. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
+| [gtalarico/pyrevitplus](https://github.com/gtalarico/pyrevitplus) | pyRevit+ helpers, including open-in-Excel; stale. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
 | [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | IFC library and geometry engine; the repo also holds Bonsai, the Blender BIM add-on. | ⚠ LGPL-3.0 | Library (C++, Python) | Found | — | — |
-| [ThatOpen/engine_web-ifc](https://github.com/ThatOpen/engine_web-ifc) | Reads and writes IFC files in JavaScript. | ⚠ MPL-2.0 | Web library (TypeScript) | Found | — | — |
-| [ThatOpen/engine_components](https://github.com/ThatOpen/engine_components) | Web BIM viewer components built on web-ifc. | MIT | Web library (TypeScript) | Found | — | — |
-| [xBimTeam/XbimEssentials](https://github.com/xBimTeam/XbimEssentials) | Core .NET library for reading and writing IFC data. | ❔ CDDL (LICENCE.md) | .NET library (C#) | Found | — | — |
+| [jeremytammik/the_building_coder_samples](https://github.com/jeremytammik/the_building_coder_samples) | Revit API sample code from The Building Coder blog. | MIT | Revit add-in samples (C#) | Found | — | — |
+| [johnpierson/RhythmForDynamo](https://github.com/johnpierson/RhythmForDynamo) | Dynamo nodes for Revit. | BSD-3-Clause | Revit (Dynamo, C#) | Found | — | — |
+| [kristiangl/RevitSheetExporter](https://github.com/kristiangl/RevitSheetExporter) | Bulk export of Revit sheets to PDF, DWG and IFC. | MIT | Revit add-in (C#) | Found | — | — |
+| [lookup-foundation/RevitLookup](https://github.com/lookup-foundation/RevitLookup) | Revit API explorer for elements and parameters. | MIT | Revit add-in (C#) | Found | — | — |
+| [M2Dawn/BIM-Automation-Tool](https://github.com/M2Dawn/BIM-Automation-Tool) | Batch export of DWG, PDF, IFC, NWC and schedules. | MIT | Revit add-in (C#) | Found | — | — |
+| [mlightcad/cad-viewer](https://github.com/mlightcad/cad-viewer) | Views DWG and DXF drawings in a web browser. | MIT | Web (TypeScript) | Found | — | — |
+| [monozukuri-ai/ezdwg](https://github.com/monozukuri-ai/ezdwg) | Reads DWG files from Python. Small, new repo. | MIT | Python library (Rust core) | Found | — | — |
+| [mozman/ezdxf](https://github.com/mozman/ezdxf) | Read and write DXF files. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [ezdxf](entries/ezdxf.md) |
+| [Nice3point/RevitTemplates](https://github.com/Nice3point/RevitTemplates) | Templates for new Revit add-in projects. | MIT | Revit add-in templates (C#) | Found | — | — |
+| [Nice3point/RevitToolkit](https://github.com/Nice3point/RevitToolkit) | Helper library for Revit add-in development. | MIT | .NET library (C#) | Found | — | — |
+| [OpenAEC-Foundation/ifccad](https://github.com/OpenAEC-Foundation/ifccad) | Drawing profile for IFC5/IFCX; alpha. | ⚠ MPL-2.0 | Rust | Found | — | — |
+| [PerkinsAndWill-IO/sPrint](https://github.com/PerkinsAndWill-IO/sPrint) | Browser extension for batch printing sheets from Autodesk Construction Cloud. | MIT | Chrome extension (TypeScript) | Found | — | — |
+| [permitzip/mutinybim](https://github.com/permitzip/mutinybim) | Browser-based BIM engine with trade add-ons. | Apache-2.0 | Web (TypeScript) | Found | — | — |
+| [permpong13/P13](https://github.com/permpong13/P13) | pyRevit helpers for Excel schedules, sheets, parameters and MEP. | ⛔ none | Revit (pyRevit) | Found | — | — |
+| [pyrevitlabs/pyRevit](https://github.com/pyrevitlabs/pyRevit) | Python platform for building Revit tools. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
+| [ricaun-io/ricaun.RevitTest](https://github.com/ricaun-io/ricaun.RevitTest) | NUnit test framework that runs Revit API tests across Revit versions. | MIT | .NET library (C#) | Found | — | — |
+| [Seed-43/Seed43](https://github.com/Seed-43/Seed43) | pyRevit productivity suite. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
 | [specklesystems/speckle-server](https://github.com/specklesystems/speckle-server) | Self-hostable model exchange server with a web 3D viewer. | ❔ Apache-2.0, except two Enterprise-licensed modules (LICENSE) | Web server (TypeScript) | Found | — | — |
 | [specklesystems/speckle-sharp-connectors](https://github.com/specklesystems/speckle-sharp-connectors) | Speckle connectors for desktop apps, including Revit. | Apache-2.0 | Revit and other hosts (C#) | Found | — | — |
 | [specklesystems/specklepy](https://github.com/specklesystems/specklepy) | Python SDK for Speckle. | Apache-2.0 | Python library | Found | — | — |
+| [stevenkfirth/xgbxml](https://github.com/stevenkfirth/xgbxml) | Create and edit gbXML. | MIT | Python library | Found | — | — |
+| [storytold/cadcraft](https://github.com/storytold/cadcraft) | Clean-room 2D/3D CAD for DXF and DWG, with CLI and MCP access. | Apache-2.0 | Desktop/CLI (Rust) | Found | — | — |
+| [ThatOpen/engine_components](https://github.com/ThatOpen/engine_components) | Web BIM viewer components built on web-ifc. | MIT | Web library (TypeScript) | Found | — | — |
+| [ThatOpen/engine_web-ifc](https://github.com/ThatOpen/engine_web-ifc) | Reads and writes IFC files in JavaScript. | ⚠ MPL-2.0 | Web library (TypeScript) | Found | — | — |
+| [tillbaum/pytiba](https://github.com/tillbaum/pytiba) | pyRevit PDF export tool. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
+| [xBimTeam/XbimEssentials](https://github.com/xBimTeam/XbimEssentials) | Core .NET library for reading and writing IFC data. | ❔ CDDL (LICENCE.md) | .NET library (C#) | Found | — | — |
 
 ## Python libraries
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
 | [CalebBell/ht](https://github.com/CalebBell/ht) | Heat-transfer library, sister to fluids. | MIT | Python library | Found | — | — |
-| [hgrecco/pint](https://github.com/hgrecco/pint) | Units library for SI and inch-pound quantities. | ❔ NOASSERTION | Python library | Found | — | — |
 | [CalebBell/thermo](https://github.com/CalebBell/thermo) | Thermodynamic properties of chemicals and mixtures, sister to fluids and ht. | MIT | Python library | Found | — | — |
+| [hgrecco/pint](https://github.com/hgrecco/pint) | Units library for SI and inch-pound quantities. | ❔ NOASSERTION | Python library | Found | — | — |
 
 ## AI agents and automation
 
@@ -175,19 +175,19 @@ Tools that cover several MEP disciplines in one package.
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
-| [autodesk-platform-services/aps-sample-mcp-server-revit-automation](https://github.com/autodesk-platform-services/aps-sample-mcp-server-revit-automation) | Autodesk sample MCP server for cloud Revit Automation. | MIT | MCP server (C#) | Found | — | — |
-| [mcp-servers-for-revit/mcp-servers-for-revit](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit) | Community Revit MCP server for rooms, pipes and elements. | MIT | MCP server (C#) | Found | — | — |
-| [mcp-servers-for-revit/mcp-server-for-revit-python](https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python) | pyRevit-based Revit MCP server; work in progress. | MIT | MCP server (Python) | Found | — | — |
-| [General-Soju/BimOnMcp](https://github.com/General-Soju/BimOnMcp) | MCP bridge for Revit and AutoCAD (IronPython, Dynamo). | ❔ NOASSERTION | MCP server (C#) | Found | — | — |
-| [puran-water/autocad-mcp](https://github.com/puran-water/autocad-mcp) | AutoCAD LT MCP server that dispatches commands through AutoLISP. | MIT | MCP server (Python) | Found | — | — |
-| [U-C4N/Autocad-MCP](https://github.com/U-C4N/Autocad-MCP) | AutoCAD MCP via COM, plus headless DXF work with ezdxf. | MIT | MCP server (Python) | Found | — | — |
-| [shtirlitsDva/cad-mcp](https://github.com/shtirlitsDva/cad-mcp) | In-process MCP for AutoCAD and Revit. | ⛔ none | MCP server (C#) | Found | — | — |
-| [bimwright/rvt-mcp](https://github.com/bimwright/rvt-mcp) | Local MCP server for Revit with a large tool set; README lists Revit 2022 to 2027. | Apache-2.0 | MCP server (C#) | Found | — | — |
-| [bimwright/dwg-mcp](https://github.com/bimwright/dwg-mcp) | AutoCAD MCP server that confirms the target drawing before it writes. | Apache-2.0 | MCP server (C#) | Found | — | — |
-| [id0o0bi/autocad-mcp](https://github.com/id0o0bi/autocad-mcp) | Agent edits of DXF/DWG through ezdxf first. Small, new repo. | MIT | MCP server (Python) | Found | — | — |
-| [QuanZ827/zexus](https://github.com/QuanZ827/zexus) | Revit agent that shows a plan and waits for user confirmation before changing the model; README lists Revit 2022 to 2026. | Apache-2.0 | Revit add-in (C#) | Found | — | — |
-| [hamzaabduljabbar/autoconst-spec-compliance-claude](https://github.com/hamzaabduljabbar/autoconst-spec-compliance-claude) | Checks Revit elements against clauses pulled from a project specification and reports pass or fail. Code is not reusable under its license. | 🔒 custom (source-available) | Python | Found | — | — |
 | [ADN-DevTech/acad-api-skill](https://github.com/ADN-DevTech/acad-api-skill) | Agent skill from Autodesk developer support for writing AutoCAD .NET plug-ins. | MIT | Agent skill (PowerShell) | Found | — | — |
+| [autodesk-platform-services/aps-sample-mcp-server-revit-automation](https://github.com/autodesk-platform-services/aps-sample-mcp-server-revit-automation) | Autodesk sample MCP server for cloud Revit Automation. | MIT | MCP server (C#) | Found | — | — |
+| [bimwright/dwg-mcp](https://github.com/bimwright/dwg-mcp) | AutoCAD MCP server that confirms the target drawing before it writes. | Apache-2.0 | MCP server (C#) | Found | — | — |
+| [bimwright/rvt-mcp](https://github.com/bimwright/rvt-mcp) | Local MCP server for Revit with a large tool set; README lists Revit 2022 to 2027. | Apache-2.0 | MCP server (C#) | Found | — | — |
+| [General-Soju/BimOnMcp](https://github.com/General-Soju/BimOnMcp) | MCP bridge for Revit and AutoCAD (IronPython, Dynamo). | ❔ NOASSERTION | MCP server (C#) | Found | — | — |
+| [hamzaabduljabbar/autoconst-spec-compliance-claude](https://github.com/hamzaabduljabbar/autoconst-spec-compliance-claude) | Checks Revit elements against clauses pulled from a project specification and reports pass or fail. Code is not reusable under its license. | 🔒 custom (source-available) | Python | Found | — | — |
+| [id0o0bi/autocad-mcp](https://github.com/id0o0bi/autocad-mcp) | Agent edits of DXF/DWG through ezdxf first. Small, new repo. | MIT | MCP server (Python) | Found | — | — |
+| [mcp-servers-for-revit/mcp-server-for-revit-python](https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python) | pyRevit-based Revit MCP server; work in progress. | MIT | MCP server (Python) | Found | — | — |
+| [mcp-servers-for-revit/mcp-servers-for-revit](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit) | Community Revit MCP server for rooms, pipes and elements. | MIT | MCP server (C#) | Found | — | — |
+| [puran-water/autocad-mcp](https://github.com/puran-water/autocad-mcp) | AutoCAD LT MCP server that dispatches commands through AutoLISP. | MIT | MCP server (Python) | Found | — | — |
+| [QuanZ827/zexus](https://github.com/QuanZ827/zexus) | Revit agent that shows a plan and waits for user confirmation before changing the model; README lists Revit 2022 to 2026. | Apache-2.0 | Revit add-in (C#) | Found | — | — |
+| [shtirlitsDva/cad-mcp](https://github.com/shtirlitsDva/cad-mcp) | In-process MCP for AutoCAD and Revit. | ⛔ none | MCP server (C#) | Found | — | — |
+| [U-C4N/Autocad-MCP](https://github.com/U-C4N/Autocad-MCP) | AutoCAD MCP via COM, plus headless DXF work with ezdxf. | MIT | MCP server (Python) | Found | — | — |
 
 ### General agent and developer tools
 
