@@ -100,6 +100,7 @@ Tools that cover several MEP disciplines in one package.
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
+| [CalcScientist](https://calcscientist.com/calculators/) | Browser-based calculators for electrical, HVAC (duct sizing, dew point), fluids, steam tables, and process design with documented formulas and printable reports. | 🔒 proprietary, no public source (free to use on the web) | Web (JavaScript) | Found | — | [calcscientist](entries/calcscientist.md) |
 | [kakarot-oncloud/openmep-suite](https://github.com/kakarot-oncloud/openmep-suite) | Web suite for HVAC, plumbing, electrical and fire; cites BS, IEC and ASHRAE methods. | MIT | Web (Python) | Found | — | — |
 | [novatechhvac/MEPQuickCalc](https://github.com/novatechhvac/MEPQuickCalc) | Offline page that claims many MEP calculators; claims not checked. | ⛔ none | Web (HTML, offline) | Found | — | — |
 
