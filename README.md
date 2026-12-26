@@ -46,7 +46,7 @@ Each section uses the same table. Full details of each entry (worked example, li
 | [CoolProp/CoolProp](https://github.com/CoolProp/CoolProp) | Fluid, refrigerant and humid-air property library. | MIT | Library (C++, wrappers) | Found | — | — |
 | [LBNL-ETA/EnergyPlus-MCP](https://github.com/LBNL-ETA/EnergyPlus-MCP) | MCP server that lets an AI agent set up and run EnergyPlus models; exploratory. | ❔ BSD-style (LBNL License.txt) | MCP server (Python) | Found | — | — |
 | [portyanikhin/pyfluids](https://github.com/portyanikhin/pyfluids) | Python wrapper over CoolProp. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [pyfluids](entries/pyfluids.md) |
-| [psychrometrics/psychrolib](https://github.com/psychrometrics/psychrolib) | Psychrometric property functions (ASHRAE psychrometric equations; edition per repo docs). | MIT | Library (multi-language) | Tried | HusseinRagab / 15.11.2026 | [psychrolib](entries/psychrolib.md) |
+| [psychrometrics/psychrolib](https://github.com/psychrometrics/psychrolib) | Psychrometric property functions (ASHRAE psychrometric equations; edition per repo docs); inactive since 2023. | MIT | Library (multi-language) | Tried | HusseinRagab / 15.11.2026 | [psychrolib](entries/psychrolib.md) |
 | [pythermalcomfort/pythermalcomfort](https://github.com/pythermalcomfort/pythermalcomfort) | Thermal comfort indices, including PMV/PPD and adaptive models. | MIT | Python library | Found | — | — |
 | [simeononsecurity/Manual-J-Load-Calculator](https://github.com/simeononsecurity/Manual-J-Load-Calculator) | Residential load calculator (Manual J method). | MIT | Web (JavaScript) | Found | — | — |
 | [TomLXXVI/python-hvac](https://github.com/TomLXXVI/python-hvac) | HVAC loads (RTS method) plus air, hydronic and refrigeration helpers. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [python-hvac](entries/python-hvac.md) |
@@ -67,19 +67,19 @@ Each section uses the same table. Full details of each entry (worked example, li
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
-| [jmoro0408/Pump-Plotting](https://github.com/jmoro0408/Pump-Plotting) | Plots a pump curve to PDF from Excel data. | ⛔ none | Python script | Found | — | — |
+| [jmoro0408/Pump-Plotting](https://github.com/jmoro0408/Pump-Plotting) | Plots a pump curve to PDF from Excel data; inactive since 2022. | ⛔ none | Python script | Found | — | — |
 
 ## Plumbing and drainage
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
-| [seanturner82/plumbing-fixtture-calculator](https://github.com/seanturner82/plumbing-fixtture-calculator) | Fixture-unit calculator (IPC method; edition not stated). | ⛔ none | Web (TypeScript) | Found | — | — |
+| [seanturner82/plumbing-fixtture-calculator](https://github.com/seanturner82/plumbing-fixtture-calculator) | Fixture-unit calculator (IPC method; repo states the 2006 to 2018 editions). | ⛔ none | Web (TypeScript) | Found | — | — |
 
 ## Fire protection
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
-| [DonVito1982/SprayHydraulic](https://github.com/DonVito1982/SprayHydraulic) | Hazen-Williams sprinkler network solver. | ⛔ none | Python | Found | — | — |
+| [DonVito1982/SprayHydraulic](https://github.com/DonVito1982/SprayHydraulic) | Hazen-Williams sprinkler network solver; inactive since 2018. | ⛔ none | Python | Found | — | — |
 | [eliteweblabs/fire-pump-curve-app](https://github.com/eliteweblabs/fire-pump-curve-app) | Fire-pump curve from three rated points. | ⛔ none | Web (JavaScript) | Found | — | — |
 | [FireDynamics/fdsreader](https://github.com/FireDynamics/fdsreader) | Reads FDS fire-simulation output for post-processing. | ⚠ GPL-3.0 | Python library | Found | — | — |
 | [jmdreher1-svg/Fire-Pump-Test-Curves](https://github.com/jmdreher1-svg/Fire-Pump-Test-Curves) | Fire-pump test curve plotter (Chart.js). | ⛔ none | Web (HTML) | Found | — | — |
@@ -133,15 +133,15 @@ Tools that cover several MEP disciplines in one package.
 | [DynamoDS/DynamoRevit](https://github.com/DynamoDS/DynamoRevit) | Dynamo libraries that connect Dynamo to Revit. | Apache-2.0 | Revit (Dynamo, C#) | Found | — | — |
 | [DynMEP/YOLOplan](https://github.com/DynMEP/YOLOplan) | Detects and counts symbols on drawings with a YOLO model. | ⚠ AGPL-3.0 | Python | Found | — | — |
 | [ErikFrits/EF-Tools](https://github.com/ErikFrits/EF-Tools) | pyRevit tools for sheets, renumbering, renaming and selection. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
-| [gtalarico/pyrevitplus](https://github.com/gtalarico/pyrevitplus) | pyRevit+ helpers, including open-in-Excel; stale. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
+| [gtalarico/pyrevitplus](https://github.com/gtalarico/pyrevitplus) | pyRevit+ helpers, including open-in-Excel; inactive since 2021. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
 | [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | IFC library and geometry engine; the repo also holds Bonsai, the Blender BIM add-on. | ⚠ LGPL-3.0 | Library (C++, Python) | Found | — | — |
 | [jeremytammik/the_building_coder_samples](https://github.com/jeremytammik/the_building_coder_samples) | Revit API sample code from The Building Coder blog. | MIT | Revit add-in samples (C#) | Found | — | — |
 | [johnpierson/RhythmForDynamo](https://github.com/johnpierson/RhythmForDynamo) | Dynamo nodes for Revit. | BSD-3-Clause | Revit (Dynamo, C#) | Found | — | — |
 | [kristiangl/RevitSheetExporter](https://github.com/kristiangl/RevitSheetExporter) | Bulk export of Revit sheets to PDF, DWG and IFC. | MIT | Revit add-in (C#) | Found | — | — |
 | [lookup-foundation/RevitLookup](https://github.com/lookup-foundation/RevitLookup) | Revit API explorer for elements and parameters. | MIT | Revit add-in (C#) | Found | — | — |
 | [M2Dawn/BIM-Automation-Tool](https://github.com/M2Dawn/BIM-Automation-Tool) | Batch export of DWG, PDF, IFC, NWC and schedules. | MIT | Revit add-in (C#) | Found | — | — |
-| [mlightcad/cad-viewer](https://github.com/mlightcad/cad-viewer) | Views DWG and DXF drawings in a web browser. | MIT | Web (TypeScript) | Found | — | — |
-| [monozukuri-ai/ezdwg](https://github.com/monozukuri-ai/ezdwg) | Reads DWG files from Python. Small, new repo. | MIT | Python library (Rust core) | Found | — | — |
+| [mlightcad/mlightcad](https://github.com/mlightcad/mlightcad) | Views and edits DWG and DXF drawings in a web browser, with no server needed. | MIT | Web (TypeScript) | Found | — | — |
+| [monozukuri-ai/ezdwg](https://github.com/monozukuri-ai/ezdwg) | Reads DWG files from Python. Small repo. | MIT | Python library (Rust core) | Found | — | — |
 | [mozman/ezdxf](https://github.com/mozman/ezdxf) | Read and write DXF files. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [ezdxf](entries/ezdxf.md) |
 | [Nice3point/RevitTemplates](https://github.com/Nice3point/RevitTemplates) | Templates for new Revit add-in projects. | MIT | Revit add-in templates (C#) | Found | — | — |
 | [Nice3point/RevitToolkit](https://github.com/Nice3point/RevitToolkit) | Helper library for Revit add-in development. | MIT | .NET library (C#) | Found | — | — |
@@ -155,7 +155,7 @@ Tools that cover several MEP disciplines in one package.
 | [specklesystems/speckle-server](https://github.com/specklesystems/speckle-server) | Self-hostable model exchange server with a web 3D viewer. | ❔ Apache-2.0, except two Enterprise-licensed modules (LICENSE) | Web server (TypeScript) | Found | — | — |
 | [specklesystems/speckle-sharp-connectors](https://github.com/specklesystems/speckle-sharp-connectors) | Speckle connectors for desktop apps, including Revit. | Apache-2.0 | Revit and other hosts (C#) | Found | — | — |
 | [specklesystems/specklepy](https://github.com/specklesystems/specklepy) | Python SDK for Speckle. | Apache-2.0 | Python library | Found | — | — |
-| [stevenkfirth/xgbxml](https://github.com/stevenkfirth/xgbxml) | Create and edit gbXML. | MIT | Python library | Found | — | — |
+| [stevenkfirth/xgbxml](https://github.com/stevenkfirth/xgbxml) | Create and edit gbXML; inactive since 2023. | MIT | Python library | Found | — | — |
 | [storytold/cadcraft](https://github.com/storytold/cadcraft) | Clean-room 2D/3D CAD for DXF and DWG, with CLI and MCP access. | Apache-2.0 | Desktop/CLI (Rust) | Found | — | — |
 | [ThatOpen/engine_components](https://github.com/ThatOpen/engine_components) | Web BIM viewer components built on web-ifc. | MIT | Web library (TypeScript) | Found | — | — |
 | [ThatOpen/engine_web-ifc](https://github.com/ThatOpen/engine_web-ifc) | Reads and writes IFC files in JavaScript. | ⚠ MPL-2.0 | Web library (TypeScript) | Found | — | — |
@@ -180,12 +180,12 @@ Tools that cover several MEP disciplines in one package.
 | [autodesk-platform-services/aps-sample-mcp-server-revit-automation](https://github.com/autodesk-platform-services/aps-sample-mcp-server-revit-automation) | Autodesk sample MCP server for cloud Revit Automation. | MIT | MCP server (C#) | Found | — | — |
 | [bimwright/dwg-mcp](https://github.com/bimwright/dwg-mcp) | AutoCAD MCP server that confirms the target drawing before it writes. | Apache-2.0 | MCP server (C#) | Found | — | — |
 | [bimwright/rvt-mcp](https://github.com/bimwright/rvt-mcp) | Local MCP server for Revit with a large tool set; README lists Revit 2022 to 2027. | Apache-2.0 | MCP server (C#) | Found | — | — |
-| [General-Soju/BimOnMcp](https://github.com/General-Soju/BimOnMcp) | MCP bridge for Revit and AutoCAD (IronPython, Dynamo). | ❔ NOASSERTION | MCP server (C#) | Found | — | — |
+| [General-Soju/BimOnMcp](https://github.com/General-Soju/BimOnMcp) | MCP bridge for Revit, Navisworks and AutoCAD (IronPython, Dynamo). | ❔ MIT text with added author lines (LICENSE) | MCP server (C#) | Found | — | — |
 | [hamzaabduljabbar/autoconst-spec-compliance-claude](https://github.com/hamzaabduljabbar/autoconst-spec-compliance-claude) | Checks Revit elements against clauses pulled from a project specification and reports pass or fail. Code is not reusable under its license. | 🔒 custom (source-available) | Python | Found | — | — |
 | [id0o0bi/autocad-mcp](https://github.com/id0o0bi/autocad-mcp) | Agent edits of DXF/DWG through ezdxf first. Small, new repo. | MIT | MCP server (Python) | Found | — | — |
 | [mcp-servers-for-revit/mcp-server-for-revit-python](https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python) | pyRevit-based Revit MCP server; work in progress. | MIT | MCP server (Python) | Found | — | — |
 | [mcp-servers-for-revit/mcp-servers-for-revit](https://github.com/mcp-servers-for-revit/mcp-servers-for-revit) | Community Revit MCP server for rooms, pipes and elements. | MIT | MCP server (C#) | Found | — | — |
-| [puran-water/autocad-mcp](https://github.com/puran-water/autocad-mcp) | AutoCAD LT MCP server that dispatches commands through AutoLISP. | MIT | MCP server (Python) | Found | — | — |
+| [puran-water/autocad-mcp](https://github.com/puran-water/autocad-mcp) | MCP server for AutoCAD LT 2024+ and full AutoCAD through AutoLISP, plus a headless DXF mode. | MIT | MCP server (Python) | Found | — | — |
 | [QuanZ827/zexus](https://github.com/QuanZ827/zexus) | Revit agent that shows a plan and waits for user confirmation before changing the model; README lists Revit 2022 to 2026. | Apache-2.0 | Revit add-in (C#) | Found | — | — |
 | [shtirlitsDva/cad-mcp](https://github.com/shtirlitsDva/cad-mcp) | In-process MCP for AutoCAD and Revit. | ⛔ none | MCP server (C#) | Found | — | — |
 | [U-C4N/Autocad-MCP](https://github.com/U-C4N/Autocad-MCP) | AutoCAD MCP via COM, plus headless DXF work with ezdxf. | MIT | MCP server (Python) | Found | — | — |
@@ -205,11 +205,11 @@ Not MEP-specific. Listed because members use them to build and check their own t
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's public agent skills, including document skills for docx, pdf, pptx and xlsx. | ⛔ none | Python | Found | — | — |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with machine-readable findings. | MIT | JavaScript | Found | — | — |
 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins. | ⛔ none | TypeScript | Found | — | — |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | Claude Code skill pack with Think, Plan, Build and Ship roles. | MIT | TypeScript | Found | — | — |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | Skill commands for coding agents (Claude Code, Codex CLI and others) that question an idea, review changes and open a pull request that says what was checked. | MIT | TypeScript | Found | — | — |
 | [github/spec-kit](https://github.com/github/spec-kit) | Playbooks that take a written spec through build and bugfix work with coding agents. | MIT | Python | Found | — | — |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | A large library of scientific skills for AI agents. | MIT | Python | Found | — | — |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Engineering-focused agent skills taken from the author's own agents directory. | MIT | Shell | Found | — | — |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | A free local plugin that keeps bulky tool output out of a coding agent's context window. | ❔ NOASSERTION | JavaScript | Found | — | — |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | A free local plugin that keeps bulky tool output out of a coding agent's context window. | 🔒 Elastic License 2.0 (source-available) | JavaScript | Found | — | — |
 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | A large set of role-based agent skills, from frontend work to research. | MIT | Shell | Found | — | — |
 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single `CLAUDE.md` file derived from Andrej Karpathy's notes on LLM coding pitfalls. | ⛔ none | Not stated | Found | — | — |
 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) | Security scanner for agent and MCP skills, with a library of known patterns. | Apache-2.0 | Python | Found | — | — |
@@ -221,17 +221,17 @@ Not MEP-specific. Listed because members use them to build and check their own t
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
 | [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) | Long-term memory and handoff between different coding-agent vendors. | MIT | Rust | Found | — | — |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | An AI gateway that calls many LLM APIs in one format, with cost tracking. | ❔ NOASSERTION | Python | Found | — | — |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | An AI gateway that calls many LLM APIs in one format, with cost tracking. | ❔ MIT, except litellm/enterprise/ (LICENSE) | Python | Found | — | — |
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Turns a codebase, its docs, schemas and PDFs into a queryable knowledge graph. | Apache-2.0 | Python | Found | — | — |
 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Compresses tool outputs, logs, files and RAG chunks before they reach the model. | Apache-2.0 | Python | Found | — | — |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | An agent-memory system designed to learn over time. | MIT | Python | Found | — | — |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Wraps software so agents can drive it through CLIs. | Apache-2.0 | Python | Found | — | — |
-| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Local desktop chat app that runs agents through Grok and Claude CLIs. | Apache-2.0 | TypeScript | Found | — | — |
+| [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Local desktop chat app where each bot is a Claude or Codex agent. | Apache-2.0 | TypeScript | Found | — | — |
 | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | An ontology layer over data, exposed as MCP, CLI and API. | Apache-2.0 | Python | Found | — | — |
 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | A multi-agent harness for swarms and coordinated workflows. | MIT | TypeScript | Found | — | — |
 | [stablyai/orca](https://github.com/stablyai/orca) | Runs a fleet of coding agents from your own subscription, on desktop, mobile or remote. | MIT | TypeScript | Found | — | — |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | Persistent memory that captures, compresses and re-injects agent session context. | Apache-2.0 | TypeScript | Found | — | — |
 | [trycua/cua](https://github.com/trycua/cua) | Open-source computer-use drivers, cross-OS sandboxes and benchmarks. | MIT | Rust | Found | — | — |
-| [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight) | An agent-memory system designed to learn over time. | MIT | Python | Found | — | — |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | Browser automation CLI and MCP server for agents. | Apache-2.0 | Rust | Found | — | — |
 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Lets agents operate desktop apps through the accessibility tree. | Apache-2.0 | Rust | Found | — | — |
 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | AI search engine and MCP server that indexes code, docs, logs and PDFs. | Apache-2.0 | Rust | Found | — | — |
@@ -240,6 +240,7 @@ Not MEP-specific. Listed because members use them to build and check their own t
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
+| [ai-openshell/openshell](https://github.com/ai-openshell/openshell) | A safe, private runtime for autonomous AI agents. | Apache-2.0 | Rust | Found | — | — |
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | A hybrid deterministic-plus-LLM code-review tool. | Apache-2.0 | Go | Found | — | — |
 | [astral-sh/ruff](https://github.com/astral-sh/ruff) | A fast Python linter and formatter, written in Rust. | MIT | Rust | Found | — | — |
 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | A local browser workspace to mark up agents' plans, specs, HTML and code diffs, then send comments back. | Apache-2.0 | TypeScript | Found | — | — |
@@ -251,11 +252,10 @@ Not MEP-specific. Listed because members use them to build and check their own t
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | A skill and proxy that shortens agent prompts into terse language to cut tokens. | Apache-2.0 | Go | Found | — | — |
 | [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) | A Git worktree CLI for running several local agents in parallel. | Apache-2.0 | Rust | Found | — | — |
 | [morluto/rea](https://github.com/morluto/rea) | An agent toolkit for reverse-engineering app behavior down to native binaries. | MIT | TypeScript | Found | — | — |
-| [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) | A safe, private runtime for autonomous AI agents. | Apache-2.0 | Rust | Found | — | — |
 | [openai/codex-security](https://github.com/openai/codex-security) | CLI and SDK that finds, validates and drafts fixes for security vulnerabilities, with SARIF and other exports. | Apache-2.0 | TypeScript | Found | — | — |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | A way to control Claude Code, Codex and similar tools from any computer or phone. | MIT | TypeScript | Found | — | — |
 | [shadcn/improve](https://github.com/shadcn/improve) | An agent skill that audits a codebase and writes self-contained markdown plans, but never implements them. | MIT | Not stated | Found | — | — |
-| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Self-hosted workspace that runs coding-agent CLIs in sandboxes, with repeatable SOPs and human approval gates. | ❔ NOASSERTION | Go | Found | — | — |
+| [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | Self-hosted workspace that runs coding-agent CLIs in sandboxes, with repeatable SOPs and human approval gates. | ❔ MIT, plus third-party components (LICENSE) | Go | Found | — | — |
 | [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | An AI pull-request reviewer that runs as a GitHub Action. | MIT | Python | Found | — | — |
 
 ## UAE/GCC workflow notes
