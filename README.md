@@ -18,7 +18,7 @@ This is not a broad AEC directory. For that, see [Awesome AECO](https://github.c
 
 License flags: ⚠ copyleft: GPL, AGPL, LGPL or MPL (the cell names which; check before commercial use) · 🔒 custom, source-available or non-OSI license (read the terms before any reuse) · ⛔ no license (do not reuse code) · ❔ NOASSERTION or non-standard license text (open the LICENSE file before reuse).
 
-Rows at tier Found are listed from public information; licenses were read from each repo on the date the row was added (15.11.2026, 16.11.2026 or 22.12.2026). Rows at Tried link an entry file with the test record. Platform is the host app or the repo's main language as GitHub reports it.
+Rows at tier Found are listed from public information; licenses were read from each repo on the date the row was added (15.11.2026, 16.11.2026, 22.12.2026 or 26.12.2026). Rows at Tried link an entry file with the test record. Platform is the host app or the repo's main language as GitHub reports it.
 
 ## Contents
 
@@ -59,7 +59,9 @@ Each section uses the same table. Full details of each entry (worked example, li
 | [ashpursglove/Ashs_MEP_Playground](https://github.com/ashpursglove/Ashs_MEP_Playground) | Piping hydraulics diagrams and electrical single-line drawings. | ⛔ none | Web (TypeScript) | Found | — | — |
 | [CalebBell/fluids](https://github.com/CalebBell/fluids) | Pipe friction, fittings, pumps and pipe schedules. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [fluids](entries/fluids.md) |
 | [e2nIEE/pandapipes](https://github.com/e2nIEE/pandapipes) | Steady-state solver for looped pipe networks (water, gas, heat). | BSD-3-Clause | Python library | Found | — | — |
+| [EverseDevelopment/revit-ductulator](https://github.com/EverseDevelopment/revit-ductulator) | Revit add-in that resizes a selected duct to an equivalent size, rectangular or round, at the same flow; the repo holds projects for Revit 2023 to 2026. | MIT | Revit add-in (C#) | Found | — | — |
 | [jlillywh/RTHYM-MOC](https://github.com/jlillywh/RTHYM-MOC) | Water-hammer transient analysis by the method of characteristics. Small, new repo. | MIT | Python | Found | — | — |
+| [OpenWaterAnalytics/EPANET](https://github.com/OpenWaterAnalytics/EPANET) | The EPANET engine: hydraulic and water-quality solver for pressurized pipe networks, as a library and command-line program. | MIT | Library and CLI (C) | Found | — | — |
 | [USEPA/WNTR](https://github.com/USEPA/WNTR) | EPANET-compatible water network solver. | ❔ NOASSERTION | Python library | Found | — | — |
 | [wangzhichao-jpg/OpenHydroNet](https://github.com/wangzhichao-jpg/OpenHydroNet) | Hydronic balancing with index-circuit and scenario runs; ships validation and known-limits notes. New repo. | Apache-2.0 | Python/Electron | Found | — | — |
 
@@ -67,13 +69,16 @@ Each section uses the same table. Full details of each entry (worked example, li
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
+| [abhinandanshirote/PumpCurvX](https://github.com/abhinandanshirote/PumpCurvX) | Digitizes head, efficiency and speed curves from pump-curve images and exports the points to Excel. Small, new repo. | MIT | Windows desktop (Python, PySide6) | Found | — | — |
 | [jmoro0408/Pump-Plotting](https://github.com/jmoro0408/Pump-Plotting) | Plots a pump curve to PDF from Excel data; inactive since 2022. | ⛔ none | Python script | Found | — | — |
 
 ## Plumbing and drainage
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
+| [aich-live/aich-storm](https://github.com/aich-live/aich-storm) | Roof runoff, gutter, outlet and rainwater-pipe capacity, and soakaway storage, citing BS EN 12056-3:2000 and BRE Digest 365 by clause; the user supplies the rainfall data. New repo. | MIT or Apache-2.0 (dual) | JavaScript library (Node.js) | Found | — | — |
 | [seanturner82/plumbing-fixtture-calculator](https://github.com/seanturner82/plumbing-fixtture-calculator) | Fixture-unit calculator (IPC method; repo states the 2006 to 2018 editions). | ⛔ none | Web (TypeScript) | Found | — | — |
+| [USEPA/Stormwater-Management-Model](https://github.com/USEPA/Stormwater-Management-Model) | EPA SWMM engine: runoff and hydraulic simulation of storm and foul sewer networks, for site drainage. | ❔ public domain per README; no LICENSE file | Engine (C) | Found | — | — |
 
 ## Fire protection
 
@@ -82,6 +87,9 @@ Each section uses the same table. Full details of each entry (worked example, li
 | [DonVito1982/SprayHydraulic](https://github.com/DonVito1982/SprayHydraulic) | Hazen-Williams sprinkler network solver; inactive since 2018. | ⛔ none | Python | Found | — | — |
 | [eliteweblabs/fire-pump-curve-app](https://github.com/eliteweblabs/fire-pump-curve-app) | Fire-pump curve from three rated points. | ⛔ none | Web (JavaScript) | Found | — | — |
 | [FireDynamics/fdsreader](https://github.com/FireDynamics/fdsreader) | Reads FDS fire-simulation output for post-processing. | ⚠ GPL-3.0 | Python library | Found | — | — |
+| [firemodels/cfast](https://github.com/firemodels/cfast) | NIST two-zone model of fire growth and smoke spread between rooms. | ❔ NIST public-service terms (LICENSE.md) | Desktop (Fortran) | Found | — | — |
+| [firemodels/fds](https://github.com/firemodels/fds) | NIST Fire Dynamics Simulator: CFD model of smoke and heat flow from fires. | ❔ NIST public-service terms (LICENSE.md) | Desktop (Fortran) | Found | — | — |
+| [firemodels/smv](https://github.com/firemodels/smv) | Smokeview: NIST viewer for FDS and CFAST results. | ❔ NIST public-service terms (LICENSE.md) | Desktop (C) | Found | — | — |
 | [jmdreher1-svg/Fire-Pump-Test-Curves](https://github.com/jmdreher1-svg/Fire-Pump-Test-Curves) | Fire-pump test curve plotter (Chart.js). | ⛔ none | Web (HTML) | Found | — | — |
 | [yeoyong2002-coder/K-Fire-Hydraulic-Solver](https://github.com/yeoyong2002-coder/K-Fire-Hydraulic-Solver) | Sprinkler hydraulics solver (Korean). | ⛔ none | Not stated | Found | — | — |
 
@@ -108,6 +116,8 @@ Tools that cover several MEP disciplines in one package.
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
+| [FZJ-IEK3-VSA/hplib](https://github.com/FZJ-IEK3-VSA/hplib) | Heat-pump database built from public Heat Pump Keymark data (mostly European air-to-water units), with fitted COP models and time-series simulation; the database CSV is CC BY 4.0. | MIT | Python library | Found | — | — |
+| [jamesccupps/CoolingTowerSim](https://github.com/jamesccupps/CoolingTowerSim) | Browser simulator of a condenser-water loop (two tower cells, two pumps) for testing staging, setpoints and control tuning; fitted to one building's trend data, so use it for relative comparisons. New repo. | MIT | Web (HTML) | Found | — | — |
 | [wangzhichao-jpg/fintube-hx](https://github.com/wangzhichao-jpg/fintube-hx) | Fin-and-tube coil rating with a published measured-data comparison and stated tolerances. Open-core: a paid tier exists. | MIT | Python library | Found | — | — |
 | [wangzhichao-jpg/opencompressor-twin](https://github.com/wangzhichao-jpg/opencompressor-twin) | Compressor performance model with a stated validity range on fitted curves; research preview. | MIT | Python library | Found | — | — |
 
@@ -169,6 +179,7 @@ Tools that cover several MEP disciplines in one package.
 | [CalebBell/ht](https://github.com/CalebBell/ht) | Heat-transfer library, sister to fluids. | MIT | Python library | Found | — | — |
 | [CalebBell/thermo](https://github.com/CalebBell/thermo) | Thermodynamic properties of chemicals and mixtures, sister to fluids and ht. | MIT | Python library | Found | — | — |
 | [hgrecco/pint](https://github.com/hgrecco/pint) | Units library for SI and inch-pound quantities. | ❔ NOASSERTION | Python library | Found | — | — |
+| [oemof/tespy](https://github.com/oemof/tespy) | Steady-state simulation of thermal plant built from components: heat pump and chiller cycles, heat exchangers, pumps. | MIT | Python library | Found | — | — |
 
 ## AI agents and automation
 
