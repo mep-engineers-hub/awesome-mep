@@ -42,12 +42,12 @@ Each section uses the same table. Full details of each entry (worked example, li
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
-| [azogue/psychrochart](https://github.com/azogue/psychrochart) | Draws psychrometric charts with overlays of points, lines and zones. | MIT | Python library | Found | — | — |
-| [CoolProp/CoolProp](https://github.com/CoolProp/CoolProp) | Fluid, refrigerant and humid-air property library. | MIT | Library (C++, wrappers) | Found | — | — |
+| [azogue/psychrochart](https://github.com/azogue/psychrochart) | Draws psychrometric charts with overlays of points, lines and zones. | MIT | Python library | Tried | HusseinRagab / 28.12.2026 | [psychrochart](entries/psychrochart.md) |
+| [CoolProp/CoolProp](https://github.com/CoolProp/CoolProp) | Fluid, refrigerant and humid-air property library. | MIT | Library (C++, wrappers) | Tried | HusseinRagab / 28.12.2026 | [coolprop](entries/coolprop.md) |
 | [LBNL-ETA/EnergyPlus-MCP](https://github.com/LBNL-ETA/EnergyPlus-MCP) | MCP server that lets an AI agent set up and run EnergyPlus models; exploratory. | ❔ BSD-style (LBNL License.txt) | MCP server (Python) | Found | — | — |
 | [portyanikhin/pyfluids](https://github.com/portyanikhin/pyfluids) | Python wrapper over CoolProp. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [pyfluids](entries/pyfluids.md) |
 | [psychrometrics/psychrolib](https://github.com/psychrometrics/psychrolib) | Psychrometric property functions (ASHRAE psychrometric equations; edition per repo docs); inactive since 2023. | MIT | Library (multi-language) | Tried | HusseinRagab / 15.11.2026 | [psychrolib](entries/psychrolib.md) |
-| [pythermalcomfort/pythermalcomfort](https://github.com/pythermalcomfort/pythermalcomfort) | Thermal comfort indices, including PMV/PPD and adaptive models. | MIT | Python library | Found | — | — |
+| [pythermalcomfort/pythermalcomfort](https://github.com/pythermalcomfort/pythermalcomfort) | Thermal comfort indices, including PMV/PPD and adaptive models. | MIT | Python library | Tried | HusseinRagab / 28.12.2026 | [pythermalcomfort](entries/pythermalcomfort.md) |
 | [simeononsecurity/Manual-J-Load-Calculator](https://github.com/simeononsecurity/Manual-J-Load-Calculator) | Residential load calculator (Manual J method). | MIT | Web (JavaScript) | Found | — | — |
 | [TomLXXVI/python-hvac](https://github.com/TomLXXVI/python-hvac) | HVAC loads (RTS method) plus air, hydronic and refrigeration helpers. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [python-hvac](entries/python-hvac.md) |
 
@@ -58,12 +58,12 @@ Each section uses the same table. Full details of each entry (worked example, li
 | [akseidel/WpfaksDuctOMatic](https://github.com/akseidel/WpfaksDuctOMatic) | Duct calculator; inactive since 2021. | MIT | Windows (WPF, C#) | Found | — | — |
 | [ashpursglove/Ashs_MEP_Playground](https://github.com/ashpursglove/Ashs_MEP_Playground) | Piping hydraulics diagrams and electrical single-line drawings. | ⛔ none | Web (TypeScript) | Found | — | — |
 | [CalebBell/fluids](https://github.com/CalebBell/fluids) | Pipe friction, fittings, pumps and pipe schedules. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [fluids](entries/fluids.md) |
-| [e2nIEE/pandapipes](https://github.com/e2nIEE/pandapipes) | Steady-state solver for looped pipe networks (water, gas, heat). | BSD-3-Clause | Python library | Found | — | — |
+| [e2nIEE/pandapipes](https://github.com/e2nIEE/pandapipes) | Steady-state solver for looped pipe networks (water, gas, heat). Tried on 0.19.0: the default friction model is Nikuradse, giving 9 to 26 % lower pressure drop than Colebrook on a 100 mm bore water pipe; set friction_model="colebrook". | BSD-3-Clause | Python library | Tried | HusseinRagab / 28.12.2026 | [pandapipes](entries/pandapipes.md) |
 | [EverseDevelopment/revit-ductulator](https://github.com/EverseDevelopment/revit-ductulator) | Revit add-in that resizes a selected duct to an equivalent size, rectangular or round, at the same flow; the repo holds projects for Revit 2023 to 2026. | MIT | Revit add-in (C#) | Found | — | — |
-| [jlillywh/RTHYM-MOC](https://github.com/jlillywh/RTHYM-MOC) | Water-hammer transient analysis by the method of characteristics. Small, new repo. Cloud test by Claude, 26.12.2026 (not a member's run): PyPI release 0.4.1 gave a wrong surge for an instant valve closure (valve head jumped to 1.32 times the Joukowsky rise, then climbed to 2.25 times, with no return wave); the GitHub code (0.4.2, commit f78f8ab) gave the expected result. Check the version before surge work. | MIT | Python | Found | — | — |
+| [jlillywh/RTHYM-MOC](https://github.com/jlillywh/RTHYM-MOC) | Water-hammer transient analysis by the method of characteristics. Small, new repo. Tried on PyPI 0.4.1 (28.12.2026): an instant valve closure gave a wrong surge (valve head jumped to 1.32 times the Joukowsky rise, then climbed to 2.25 times, with no return wave). A cloud check of the GitHub code (0.4.2, commit f78f8ab, 26.12.2026) gave the expected result. Check the version before surge work. | MIT | Python | Tried | HusseinRagab / 28.12.2026 | [rthym-moc](entries/rthym-moc.md) |
 | [OpenWaterAnalytics/EPANET](https://github.com/OpenWaterAnalytics/EPANET) | The EPANET engine: hydraulic and water-quality solver for pressurized pipe networks, as a library and command-line program. | MIT | Library and CLI (C) | Found | — | — |
-| [USEPA/WNTR](https://github.com/USEPA/WNTR) | EPANET-compatible water network solver. | ❔ NOASSERTION | Python library | Found | — | — |
-| [wangzhichao-jpg/OpenHydroNet](https://github.com/wangzhichao-jpg/OpenHydroNet) | Hydronic balancing with index-circuit and scenario runs; ships validation and known-limits notes. New repo. | Apache-2.0 | Python/Electron | Found | — | — |
+| [USEPA/WNTR](https://github.com/USEPA/WNTR) | EPANET-compatible water network solver. Tried on 1.5.0: install "six" by hand, or the import fails. | ❔ NOASSERTION | Python library | Tried | HusseinRagab / 28.12.2026 | [wntr](entries/wntr.md) |
+| [wangzhichao-jpg/OpenHydroNet](https://github.com/wangzhichao-jpg/OpenHydroNet) | Hydronic balancing with index-circuit and scenario runs; ships validation and known-limits notes. New repo. | Apache-2.0 | Python/Electron | Tried | HusseinRagab / 28.12.2026 | [openhydronet](entries/openhydronet.md) |
 
 ## Pumps and fans
 
@@ -118,7 +118,7 @@ Tools that cover several MEP disciplines in one package.
 | --- | --- | --- | --- | --- | --- | --- |
 | [FZJ-IEK3-VSA/hplib](https://github.com/FZJ-IEK3-VSA/hplib) | Heat-pump database built from public Heat Pump Keymark data (mostly European air-to-water units), with fitted COP models and time-series simulation; the database CSV is CC BY 4.0. | MIT | Python library | Found | — | — |
 | [jamesccupps/CoolingTowerSim](https://github.com/jamesccupps/CoolingTowerSim) | Browser simulator of a condenser-water loop (two tower cells, two pumps) for testing staging, setpoints and control tuning; fitted to one building's trend data, so use it for relative comparisons. New repo. | MIT | Web (HTML) | Found | — | — |
-| [wangzhichao-jpg/fintube-hx](https://github.com/wangzhichao-jpg/fintube-hx) | Fin-and-tube coil rating with a published measured-data comparison and stated tolerances. Open-core: a paid tier exists. | MIT | Python library | Found | — | — |
+| [wangzhichao-jpg/fintube-hx](https://github.com/wangzhichao-jpg/fintube-hx) | Fin-and-tube coil rating with a published measured-data comparison and stated tolerances. Open-core: a paid tier exists. | MIT | Python library | Tried | HusseinRagab / 28.12.2026 | [fintube-hx](entries/fintube-hx.md) |
 | [wangzhichao-jpg/opencompressor-twin](https://github.com/wangzhichao-jpg/opencompressor-twin) | Compressor performance model with a stated validity range on fitted curves; research preview. | MIT | Python library | Found | — | — |
 
 ## CAD/BIM data exchange
@@ -126,7 +126,7 @@ Tools that cover several MEP disciplines in one package.
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
 | [ADN-DevTech/RevitTrainingMaterial](https://github.com/ADN-DevTech/RevitTrainingMaterial) | Revit API training labs from Autodesk developer support; inactive since 2021. | MIT | Revit add-in samples (C#) | Found | — | — |
-| [aegis1980/cad-to-shapely](https://github.com/aegis1980/cad-to-shapely) | Turns DXF geometry into shapely polygons, for example room outlines. | MIT | Python library | Found | — | — |
+| [aegis1980/cad-to-shapely](https://github.com/aegis1980/cad-to-shapely) | Turns DXF geometry into shapely polygons, for example room outlines. | MIT | Python library | Tried | HusseinRagab / 28.12.2026 | [cad-to-shapely](entries/cad-to-shapely.md) |
 | [Amoursol/dynamoPython](https://github.com/Amoursol/dynamoPython) | Python examples for Dynamo; inactive since 2024. | MIT | Revit (Dynamo, Python) | Found | — | — |
 | [andydandy74/ClockworkForDynamo](https://github.com/andydandy74/ClockworkForDynamo) | Package of 450+ custom Dynamo nodes. | MIT | Revit (Dynamo, Python) | Found | — | — |
 | [BIM2SIM/bim2sim](https://github.com/BIM2SIM/bim2sim) | Converts IFC models into thermal zones and building-simulation inputs. | ⚠ LGPL-3.0 | Python library | Found | — | — |
@@ -144,14 +144,14 @@ Tools that cover several MEP disciplines in one package.
 | [DynMEP/YOLOplan](https://github.com/DynMEP/YOLOplan) | Detects and counts symbols on drawings with a YOLO model. | ⚠ AGPL-3.0 | Python | Found | — | — |
 | [ErikFrits/EF-Tools](https://github.com/ErikFrits/EF-Tools) | pyRevit tools for sheets, renumbering, renaming and selection. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
 | [gtalarico/pyrevitplus](https://github.com/gtalarico/pyrevitplus) | pyRevit+ helpers, including open-in-Excel; inactive since 2021. | ⚠ GPL-3.0 | Revit (pyRevit) | Found | — | — |
-| [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | IFC library and geometry engine; the repo also holds Bonsai, the Blender BIM add-on. | ⚠ LGPL-3.0 | Library (C++, Python) | Found | — | — |
+| [IfcOpenShell/IfcOpenShell](https://github.com/IfcOpenShell/IfcOpenShell) | IFC library and geometry engine; the repo also holds Bonsai, the Blender BIM add-on. | ⚠ LGPL-3.0 | Library (C++, Python) | Tried | HusseinRagab / 28.12.2026 | [ifcopenshell](entries/ifcopenshell.md) |
 | [jeremytammik/the_building_coder_samples](https://github.com/jeremytammik/the_building_coder_samples) | Revit API sample code from The Building Coder blog. | MIT | Revit add-in samples (C#) | Found | — | — |
 | [johnpierson/RhythmForDynamo](https://github.com/johnpierson/RhythmForDynamo) | Dynamo nodes for Revit. | BSD-3-Clause | Revit (Dynamo, C#) | Found | — | — |
 | [kristiangl/RevitSheetExporter](https://github.com/kristiangl/RevitSheetExporter) | Bulk export of Revit sheets to PDF, DWG and IFC. | MIT | Revit add-in (C#) | Found | — | — |
 | [lookup-foundation/RevitLookup](https://github.com/lookup-foundation/RevitLookup) | Revit API explorer for elements and parameters. | MIT | Revit add-in (C#) | Found | — | — |
 | [M2Dawn/BIM-Automation-Tool](https://github.com/M2Dawn/BIM-Automation-Tool) | Batch export of DWG, PDF, IFC, NWC and schedules. | MIT | Revit add-in (C#) | Found | — | — |
 | [mlightcad/mlightcad](https://github.com/mlightcad/mlightcad) | Views and edits DWG and DXF drawings in a web browser, with no server needed. | MIT | Web (TypeScript) | Found | — | — |
-| [monozukuri-ai/ezdwg](https://github.com/monozukuri-ai/ezdwg) | Reads DWG files from Python. Small repo. | MIT | Python library (Rust core) | Found | — | — |
+| [monozukuri-ai/ezdwg](https://github.com/monozukuri-ai/ezdwg) | Reads DWG files from Python. Small repo. Tried on 0.24.0: leaves out ACAD_TABLE, ARC_DIMENSION and LIGHT entities without warning; read the entry before relying on entity counts. | MIT | Python library (Rust core) | Tried | HusseinRagab / 28.12.2026 | [ezdwg](entries/ezdwg.md) |
 | [mozman/ezdxf](https://github.com/mozman/ezdxf) | Read and write DXF files. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [ezdxf](entries/ezdxf.md) |
 | [Nice3point/RevitTemplates](https://github.com/Nice3point/RevitTemplates) | Templates for new Revit add-in projects. | MIT | Revit add-in templates (C#) | Found | — | — |
 | [Nice3point/RevitToolkit](https://github.com/Nice3point/RevitToolkit) | Helper library for Revit add-in development. | MIT | .NET library (C#) | Found | — | — |
@@ -165,7 +165,7 @@ Tools that cover several MEP disciplines in one package.
 | [specklesystems/speckle-server](https://github.com/specklesystems/speckle-server) | Self-hostable model exchange server with a web 3D viewer. | ❔ Apache-2.0, except two Enterprise-licensed modules (LICENSE) | Web server (TypeScript) | Found | — | — |
 | [specklesystems/speckle-sharp-connectors](https://github.com/specklesystems/speckle-sharp-connectors) | Speckle connectors for desktop apps, including Revit. | Apache-2.0 | Revit and other hosts (C#) | Found | — | — |
 | [specklesystems/specklepy](https://github.com/specklesystems/specklepy) | Python SDK for Speckle. | Apache-2.0 | Python library | Found | — | — |
-| [stevenkfirth/xgbxml](https://github.com/stevenkfirth/xgbxml) | Create and edit gbXML; inactive since 2023. | MIT | Python library | Found | — | — |
+| [stevenkfirth/xgbxml](https://github.com/stevenkfirth/xgbxml) | Create and edit gbXML; inactive since 2023. Tried on 0.0.10: set_shell() silently drops the last point of an open loop; close the point list yourself. | MIT | Python library | Tried | HusseinRagab / 28.12.2026 | [xgbxml](entries/xgbxml.md) |
 | [storytold/cadcraft](https://github.com/storytold/cadcraft) | Clean-room 2D/3D CAD for DXF and DWG, with CLI and MCP access. | Apache-2.0 | Desktop/CLI (Rust) | Found | — | — |
 | [ThatOpen/engine_components](https://github.com/ThatOpen/engine_components) | Web BIM viewer components built on web-ifc. | MIT | Web library (TypeScript) | Found | — | — |
 | [ThatOpen/engine_web-ifc](https://github.com/ThatOpen/engine_web-ifc) | Reads and writes IFC files in JavaScript. | ⚠ MPL-2.0 | Web library (TypeScript) | Found | — | — |
@@ -176,9 +176,9 @@ Tools that cover several MEP disciplines in one package.
 
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
-| [CalebBell/ht](https://github.com/CalebBell/ht) | Heat-transfer library, sister to fluids. | MIT | Python library | Found | — | — |
-| [CalebBell/thermo](https://github.com/CalebBell/thermo) | Thermodynamic properties of chemicals and mixtures, sister to fluids and ht. | MIT | Python library | Found | — | — |
-| [hgrecco/pint](https://github.com/hgrecco/pint) | Units library for SI and inch-pound quantities. | ❔ NOASSERTION | Python library | Found | — | — |
+| [CalebBell/ht](https://github.com/CalebBell/ht) | Heat-transfer library, sister to fluids. | MIT | Python library | Tried | HusseinRagab / 28.12.2026 | [ht](entries/ht.md) |
+| [CalebBell/thermo](https://github.com/CalebBell/thermo) | Thermodynamic properties of chemicals and mixtures, sister to fluids and ht. | MIT | Python library | Tried | HusseinRagab / 28.12.2026 | [thermo](entries/thermo.md) |
+| [hgrecco/pint](https://github.com/hgrecco/pint) | Units library for SI and inch-pound quantities. Tried on 0.26.2: "Btu" is the ISO Btu; use "Btu_it" for exact IT values. | ❔ NOASSERTION | Python library | Tried | HusseinRagab / 28.12.2026 | [pint](entries/pint.md) |
 | [oemof/tespy](https://github.com/oemof/tespy) | Steady-state simulation of thermal plant built from components: heat pump and chiller cycles, heat exchangers, pumps. | MIT | Python library | Found | — | — |
 
 ## AI agents and automation
