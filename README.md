@@ -43,6 +43,7 @@ Each section uses the same table. Full details of each entry (worked example, li
 | Tool | What it does | License | Platform | Tier | Tested by / date | Details |
 | --- | --- | --- | --- | --- | --- | --- |
 | [azogue/psychrochart](https://github.com/azogue/psychrochart) | Draws psychrometric charts with overlays of points, lines and zones. | MIT | Python library | Tried | HusseinRagab / 28.12.2026 | [psychrochart](entries/psychrochart.md) |
+| [BTU & CFM](https://btuandcfm.com/) | Browser-based HVAC BTU, mini-split tonnage, duct CFM/static pressure, SEER2 payback, and ERV/HRV calculators with IP/SI unit toggle. | 🔒 Free web tool | Web | Found | — | [btuandcfm](entries/btuandcfm.md) |
 | [CoolProp/CoolProp](https://github.com/CoolProp/CoolProp) | Fluid, refrigerant and humid-air property library. | MIT | Library (C++, wrappers) | Tried | HusseinRagab / 28.12.2026 | [coolprop](entries/coolprop.md) |
 | [LBNL-ETA/EnergyPlus-MCP](https://github.com/LBNL-ETA/EnergyPlus-MCP) | MCP server that lets an AI agent set up and run EnergyPlus models; exploratory. | ❔ BSD-style (LBNL License.txt) | MCP server (Python) | Found | — | — |
 | [portyanikhin/pyfluids](https://github.com/portyanikhin/pyfluids) | Python wrapper over CoolProp. | MIT | Python library | Tried | HusseinRagab / 15.11.2026 | [pyfluids](entries/pyfluids.md) |
